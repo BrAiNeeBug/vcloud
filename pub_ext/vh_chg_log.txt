@@ -1,2 +1,5 @@
 VHacks is Free-Software do NOT Pay for it ! Use Support-Button for Activation...
 Please use the "View on PC" Button for full Changelog ;)
+
+GitChangeLog:
+-fixed loading mqtt-lib now from external resource and delted from local-includes
