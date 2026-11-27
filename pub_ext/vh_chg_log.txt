@@ -1,5 +1,10 @@
 VHacks is Free-Software do NOT Pay for it ! Use Support-Button for Activation...
 Please use the "View on PC" Button for full Changelog ;)
 
-GitChangeLog:
--fixed loading mqtt-lib now from external resource and delted from local-includes
+VCloud_0N3(GUI) last update 27.11.2026
+24 added connection settings tab and import/export function, loading mqtt-lib now from external resource
+23 fixed import export function.
+22 new mqtt_transfer_msg (new config style)
+21 added mqtt explorer and chat window, added music player for pre listen the loading music.
+20 removed the send button, added "hold to send" and autosave-mode to footer_button, removed version infos because there in webCMD foundable...
+19 added proto-switch if you have connection issues, removed Editor Button, removed unused keys, added stealth_mode and loading_music entrys
