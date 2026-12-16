@@ -9,9 +9,6 @@
   ::::    ::   :::  ::   :::   ::: :::   ::  :::  :::: ::                ::   :::   :: ::::  ::   :::   :::: ::  :::     ::    :: ::::  
    :       :   : :   :   : :   :: :: :   :   :::  :: : :                  :   : :  : :: ::    :   : :  :: :  :    :      :    : :: ::   
 Please use the "View on PC" Button for full HelpMe ;)
-Detection Status: OK(UD062026+)
-
-ErrorCodeList: Runtime
 D0 = S-CHECK: E-00 (internal for support)
 E0 = S-CHECK: E-H0 (internal for support)
 E1 = LOADING ERROR(T): Loading interrupted, just try again!
