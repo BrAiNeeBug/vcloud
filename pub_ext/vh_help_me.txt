@@ -9,3 +9,24 @@
   ::::    ::   :::  ::   :::   ::: :::   ::  :::  :::: ::                ::   :::   :: ::::  ::   :::   :::: ::  :::     ::    :: ::::  
    :       :   : :   :   : :   :: :: :   :   :::  :: : :                  :   : :  : :: ::    :   : :  :: :  :    :      :    : :: ::   
 Please use the "View on PC" Button for full HelpMe ;)
+Detection Status: OK(UD062026+)
+
+ErrorCodeList:
+Runtime (1.6.5.7s+)
+D0 = S-CHECK: E-00 (internal for support)
+E0 = S-CHECK: E-H0 (internal for support)
+E1 = LOADING ERROR(T): Loading interrupted, just try again!
+E2 = LOADING ERROR(CC): Loading interrupted, just try again!
+E3 = S-CHECK: E-C0 (internal for support)
+E4 = S-CHECK: E-C1 (internal for support)
+E5 = STARTUP ERROR: The Gamefiles for Automatic-Startup are not found. Start the Game NOW! Then press OK! This Message will close in 30 seconds...
+E6 = RESOLUTION ERROR: Mode X/Y not supported!
+E7 = S-CHECK: E-R0 (internal for support)
+E8 = S-CHECK: E-D0 (internal for support)
+E9 = S-CHECK: E-H1 (internal for support)
+E10 = S-CHECK: E-H2 (internal for support)
+E11 = S-CHECK: E-H3 (internal for support)
+E12 = RUNTIME ERROR: Triggermode not available!
+E13 = RESOLUTION ERROR: Mode X/Y not supported!
+E14 = S-CHECK: E-H4 (internal for support)
+E15 = NO CONFIG FOUND: (FirstTimeUser? >>> Please go into Settings first <<<)
