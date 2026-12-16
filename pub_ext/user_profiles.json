@@ -1,6 +1,6 @@
 [
   {
-    "name": "BrAiNCfG(VAL)1",
+    "name": "BrAiNCfG_GG(VAL)",
     "config": {
       "V1": 0,
       "V2": 0,
@@ -52,7 +52,7 @@
     }
   },
   {
-    "name": "BrAiNCfG(VAL)2",
+    "name": "BrAiNCfG_FF(VAL)",
     "config": {
       "V1": 0,
       "V2": 0,
@@ -104,7 +104,7 @@
     }
   },
   {
-    "name": "Dark(VAL)1",
+    "name": "Dark_B00M(VAL)",
     "config": {
       "V1": 0,
       "V2": 0,
