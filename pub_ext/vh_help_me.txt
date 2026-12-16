@@ -9,21 +9,20 @@
   ::::    ::   :::  ::   :::   ::: :::   ::  :::  :::: ::                ::   :::   :: ::::  ::   :::   :::: ::  :::     ::    :: ::::  
    :       :   : :   :   : :   :: :: :   :   :::  :: : :                  :   : :  : :: ::    :   : :  :: :  :    :      :    : :: ::   
 Please use the "View on PC" Button for full HelpMe ;)
-
-D0 = S-CHECK: E-00 (internal for support)
-E0 = S-CHECK: E-H0 (internal for support)
+D0 = S-CHECK: E-00 (int)
+E0 = S-CHECK: E-H0 (int)
 E1 = LOADING ERROR(T): Loading interrupted, just try again!
 E2 = LOADING ERROR(CC): Loading interrupted, just try again!
-E3 = S-CHECK: E-C0 (internal for support)
-E4 = S-CHECK: E-C1 (internal for support)
+E3 = S-CHECK: E-C0 (int)
+E4 = S-CHECK: E-C1 (int)
 E5 = STARTUP ERROR: The Gamefiles for Automatic-Startup are not found. Start the Game NOW! Then press OK! This Message will close in 30 seconds...
 E6 = RESOLUTION ERROR: Mode X/Y not supported!
-E7 = S-CHECK: E-R0 (internal for support)
-E8 = S-CHECK: E-D0 (internal for support)
-E9 = S-CHECK: E-H1 (internal for support)
-E10 = S-CHECK: E-H2 (internal for support)
-E11 = S-CHECK: E-H3 (internal for support)
-E12 = RUNTIME ERROR: Triggermode not available!
+E7 = S-CHECK: E-R0 (int)
+E8 = S-CHECK: E-D0 (int)
+E9 = S-CHECK: E-H1 (int)
+E10 = S-CHECK: E-H2 (int)
+E11 = S-CHECK: E-H3 (int)
+E12 = RUNTIME ERROR: Mode not available!
 E13 = RESOLUTION ERROR: Mode X/Y not supported!
-E14 = S-CHECK: E-H4 (internal for support)
+E14 = S-CHECK: E-H4 (int)
 E15 = NO CONFIG FOUND: (FirstTimeUser? >>> Please go into Settings first <<<)
