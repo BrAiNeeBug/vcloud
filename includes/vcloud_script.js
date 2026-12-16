@@ -836,7 +836,7 @@ function deleteProfile(){
     const sel=document.getElementById("profileSelect").value;
     if(!sel){log("⚠️ Select a profile first!"); return;}
     if(sel.startsWith("__default__")){log("⚠️ Online-Profiles cannot be deleted!"); return;}
-    if(sel.startsWith("__cloud__")){log("⚠️ Cloud-Profiles can only be managed on the server!"); return;}
+    if(sel.startsWith("__cloud__")){log("⚠️ User-Profiles can only be managed on the server!"); return;}
     if(!confirm("Delete profile: "+sel+"?")){return;}
     localStorage.removeItem("vcloud_profile_"+sel);
     updateProfileList();
@@ -868,7 +868,7 @@ async function loadServerUserProfiles() {
         // (wie ueberall sonst beim Import) bewusst nie ausgelesen.
         serverUserProfiles = Array.isArray(data) ? data : (data.profiles || []);
         updateProfileList();
-        log('✅ Cloud-Profiles loaded (' + serverUserProfiles.length + ')');
+        log('✅ User-Profiles loaded (' + serverUserProfiles.length + ')');
     } catch (e) {
         console.warn('No user_profiles.json found:', e);
     }
@@ -918,10 +918,10 @@ function updateProfileList(){
         sel.appendChild(grpDefault);
     }
 
-    // Group 2: Cloud-Profiles from server
+    // Group 2: User-Profiles from server
     if (serverUserProfiles.length > 0) {
         const grpCloud = document.createElement("optgroup");
-        grpCloud.label = "☁️ Cloud-Profiles";
+        grpCloud.label = "🙍‍♂️User-Profiles";
         serverUserProfiles.forEach(p => {
             const opt = document.createElement("option");
             opt.value = "__cloud__" + p.name;
